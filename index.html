@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Custom Tailwind Colors -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            dusty: "#765D67",
+            rose: "#6D3C52",
+            plum: "#4B2138",
+            darkblack: "#1B0C1A",
+            violetgrey: "#2D222F",
+            blush: "#FADCD5",
+          },
+        },
+      },
+    };
+  </script>
+  <!-- AOS (Animations) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-darkblack text-blush font-sans">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full bg-violetgrey bg-opacity-90 backdrop-blur-md p-4 flex justify-between items-center z-50 shadow-lg">
+    <h1 class="text-2xl font-extrabold">MEGHA</h1>
+    <ul class="flex space-x-6 font-medium">
+      <li><a href="#about" class="hover:text-rose transition">About</a></li>
+      <li><a href="#projects" class="hover:text-rose transition">Projects</a></li>
+      <li><a href="#contact" class="hover:text-rose transition">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="h-screen flex flex-col justify-center items-center bg-gradient-to-b from-dusty to-darkblack text-center px-4">
+    <h2 class="text-5xl md:text-6xl font-extrabold text-blush mb-6" data-aos="fade-down">Hello, I’m <span class="text-rose">MEGHA</span></h2>
+    <p class="mt-2 text-lg md:text-xl text-gray-300 max-w-xl" data-aos="fade-up" data-aos-delay="200">
+      Frontend Developer | MERN Stack Intern | Passionate about clean UI & modern web.
+    </p>
+    <button class="mt-6 px-6 py-3 bg-rose hover:bg-plum rounded-lg text-white font-semibold transition transform hover:scale-105 shadow-lg" data-aos="zoom-in" data-aos-delay="400">
+      View My Work
+    </button>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 text-center bg-darkblack">
+    <h2 class="text-3xl font-bold text-blush mb-6" data-aos="fade-up">About Me</h2>
+    <p class="max-w-2xl mx-auto text-gray-300 leading-relaxed" data-aos="fade-up" data-aos-delay="200">
+      I’m a passionate frontend developer with experience in HTML, CSS, Tailwind, and JavaScript. 
+      I love creating smooth, minimal, and visually striking websites that provide great user experiences.
+    </p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-20 bg-violetgrey text-center">
+    <h2 class="text-3xl font-bold text-blush mb-10" data-aos="fade-up">Projects</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-6">
+      
+      <!-- Project 1 -->
+      <div class="bg-plum rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition" data-aos="flip-left">
+        <img src="coffeeshop.png" alt="Project 1" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold">Coffee Shop Website</h3>
+          <p class="mt-2 text-sm text-gray-300">Coffee shop website built with HTML, CSS, and a touch of JavaScript for interactivity.</p>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="bg-rose rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition" data-aos="flip-left" data-aos-delay="200">
+        <img src="weatherImg.png" alt="Project 2" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold">Weather UI</h3>
+          <p class="mt-2 text-sm text-gray-100">Weather forecast UI with responsive layout and API integration.</p>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="bg-dusty rounded-lg overflow-hidden shadow-lg transform hover:scale-105 transition" data-aos="flip-left" data-aos-delay="400">
+        <img src="sushiImg.png" alt="Project 3" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold">Sushi Shop Website</h3>
+          <p class="mt-2 text-sm text-gray-200">Sushi shop website created with HTML, CSS, and a bit of JavaScript for interactive features.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-darkblack text-center">
+    <h2 class="text-3xl font-bold text-blush mb-6" data-aos="fade-up">Contact Me</h2>
+    <form class="mt-8 max-w-lg mx-auto space-y-4" data-aos="fade-up" data-aos-delay="200">
+      <input type="text" placeholder="Your Name" class="w-full p-3 rounded bg-violetgrey text-white placeholder-gray-400 focus:ring-2 focus:ring-rose outline-none transition">
+      <input type="email" placeholder="Your Email" class="w-full p-3 rounded bg-violetgrey text-white placeholder-gray-400 focus:ring-2 focus:ring-rose outline-none transition">
+      <textarea placeholder="Your Message" class="w-full p-3 rounded bg-violetgrey text-white placeholder-gray-400 focus:ring-2 focus:ring-rose outline-none transition"></textarea>
+      <button class="px-6 py-3 bg-rose hover:bg-plum rounded-lg text-white font-semibold transition transform hover:scale-105 shadow-lg">
+        Send Message
+      </button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-violetgrey py-6 text-center text-gray-400">
+    © 2025 MEHENAZ TABASSUM Portfolio. All rights reserved.
+  </footer>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true,
+    });
+  </script>
+
+</body>
+</html>
